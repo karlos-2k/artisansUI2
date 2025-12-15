@@ -1,0 +1,35 @@
+{
+  "profile": {
+    "id": 1,
+    "user": {
+      "id": 1,
+      "username": "Chic Charms MJ"
+    },
+    "bio": "\"I design handmade jewelry that blends tradition with modern elegance. Every ornament is crafted with detail and love.\"",
+    "instagramLink": "",
+    "photoUrl": "https://localhost:8080/uploads/1756744259223-2f50f521-7ad2-4ac4-b848-29e6d991ab8e.jpeg",
+    "coverUrl": "https://localhost:8080/uploads/1756744264948-667a1c15-1afb-4975-bed1-cbd79b3d1ab5.jpeg",
+    "location": "Jaipur, India",
+    "email": "mj052827@gmail.com",
+    "phone": "9876543215",
+    "skills": [
+      "Handmade Jewelry"
+    ]
+  },
+  "uploads": [
+    {
+      "id": 1756744259226,
+      "type": "photo",
+      "url": "https://localhost:8080/uploads/1756744259223-2f50f521-7ad2-4ac4-b848-29e6d991ab8e.jpeg",
+      "thumbnailUrl": "https://localhost:8080/uploads/1756744259223-2f50f521-7ad2-4ac4-b848-29e6d991ab8e.jpeg",
+      "createdAt": "2025-09-01T16:30:59.226Z",
+      "title": "photo.jpeg",
+      "description": null,
+      "isProfilePhoto": true,
+      "isCoverPhoto": false
+    }
+  ],
+  "followers": [
+    133006671
+  ]
+}

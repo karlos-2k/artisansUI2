@@ -1,0 +1,132 @@
+/** @import must precede all other statements */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Fraunces:wght@500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /**
+   * Tailwind CSS theme
+   * tailwind.config.ts expects the following color variables to be expressed as HSL values.
+   * A different format will require also updating the theme in tailwind.config.ts.
+  */
+  :root {
+    --background: 30 33% 98%; /* warm ivory */
+    --foreground: 26 40% 15%; /* deep umber */
+
+    --card: 0 0% 100%;
+    --card-foreground: 26 40% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 26 40% 15%;
+
+    --primary: 18 75% 47%; /* terracotta */
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 27 30% 92%; /* sand */
+    --secondary-foreground: 26 40% 15%;
+
+    --muted: 27 28% 94%;
+    --muted-foreground: 26 22% 40%;
+
+    --accent: 160 25% 38%; /* sage */
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 70% 45%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 24 20% 88%;
+    --input: 24 20% 88%;
+    --ring: 18 75% 47%;
+
+    --radius: 0.6rem;
+
+    --sidebar-background: 30 33% 98%;
+
+    --sidebar-foreground: 26 40% 15%;
+
+    --sidebar-primary: 18 75% 47%;
+
+    --sidebar-primary-foreground: 0 0% 100%;
+
+    --sidebar-accent: 27 30% 92%;
+
+    --sidebar-accent-foreground: 26 40% 15%;
+
+    --sidebar-border: 24 20% 88%;
+
+    --sidebar-ring: 18 75% 47%;
+  }
+
+  .dark {
+    --background: 24 20% 6%;
+    --foreground: 30 33% 96%;
+
+    --card: 24 20% 8%;
+    --card-foreground: 30 33% 96%;
+
+    --popover: 24 20% 8%;
+    --popover-foreground: 30 33% 96%;
+
+    --primary: 18 75% 60%;
+    --primary-foreground: 24 20% 6%;
+
+    --secondary: 24 15% 14%;
+    --secondary-foreground: 30 33% 96%;
+
+    --muted: 24 15% 14%;
+    --muted-foreground: 30 12% 72%;
+
+    --accent: 160 25% 24%;
+    --accent-foreground: 30 33% 96%;
+
+    --destructive: 0 62% 40%;
+    --destructive-foreground: 30 33% 96%;
+
+    --border: 24 15% 18%;
+    --input: 24 15% 18%;
+    --ring: 18 75% 60%;
+
+    --sidebar-background: 24 20% 6%;
+    --sidebar-foreground: 30 33% 96%;
+    --sidebar-primary: 18 75% 60%;
+    --sidebar-primary-foreground: 24 20% 6%;
+    --sidebar-accent: 24 15% 14%;
+    --sidebar-accent-foreground: 30 33% 96%;
+    --sidebar-border: 24 15% 18%;
+    --sidebar-ring: 18 75% 60%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    position: relative;
+    min-height: 100vh;
+  }
+
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background-image: url('https://images.pexels.com/photos/5302903/pexels-photo-5302903.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    filter: blur(4px);
+    transform: scale(1.04);
+    z-index: -1;
+  }
+}
+
+@layer base {
+  h1, h2, h3, h4 {
+    font-family: "Fraunces", ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+    letter-spacing: -0.01em;
+  }
+}
